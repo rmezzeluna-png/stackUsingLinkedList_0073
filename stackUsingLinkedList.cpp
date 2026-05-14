@@ -47,4 +47,19 @@ public:
     }
 
     void peek()
+    {
+        if (top == NULL)
+        {
+            cout << "list is empty." << endl;
+        }
+        else
+        {
+            Node *current = top;
+            while (current != NULL)
+        
+        {
+            cout << current->data << " " << endl;
+            current = current->next;
+        }
+    }
 }
