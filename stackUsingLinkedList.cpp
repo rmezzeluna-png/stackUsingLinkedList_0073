@@ -64,13 +64,13 @@ public:
             cout << endl;
         }
     }
-    bool isEmpt()
+    bool isEmpty()
     {
         return top == NULL;
     }
 };
 
-int mainn()
+int main()
 {
     stack stack;
 
@@ -79,6 +79,12 @@ int mainn()
 
     while (choice != 5)
     {
-        
+
+        cout << "1.push\n";
+        cout << "2.pop\n";
+        cout << "3.peek\n";
+        cout << "4.exit\n";
+        cout << "enter your choice\n";
+        cin >> choice;
     }
 }
