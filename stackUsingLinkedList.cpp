@@ -86,5 +86,14 @@ int main()
         cout << "4.exit\n";
         cout << "enter your choice\n";
         cin >> choice;
+
+        switch (choice)
+        {
+        case 1:
+            cout << "enter the value to push: ";
+            cin >> value;
+            stack.push(value);
+            break;
+        }
     }
 }
