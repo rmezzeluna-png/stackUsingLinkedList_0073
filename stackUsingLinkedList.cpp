@@ -43,7 +43,7 @@ public:
 
         Node *temp = top;
         top = top->next;
-        cout << "popped value: " << top->data << endl
+        cout << "popped value: " << top->data << endl;
     }
 
     void peek()
@@ -57,9 +57,15 @@ public:
             Node *current = top;
             while (current != NULL)
         
-        {
-            cout << current->data << " " << endl;
-            current = current->next;
+            {
+                 cout << current->data << " " << endl;
+                current = current->next;
+            }
+            cout << endl;
         }
+    }
+    bool isEmpt()
+    {
+        return top == NULL;
     }
 }
