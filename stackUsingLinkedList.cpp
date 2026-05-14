@@ -68,4 +68,9 @@ public:
     {
         return top == NULL;
     }
+};
+
+int mainn()
+{
+    stack stack;
 }
