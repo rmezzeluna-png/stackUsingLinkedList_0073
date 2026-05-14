@@ -40,5 +40,9 @@ public:
         {
             cout << "stack is empty." << endl;
         }
+
+        Node *temp = top;
+        top = top->next;
+        cout << "popped value: " << top->data << endl
     }
 }
