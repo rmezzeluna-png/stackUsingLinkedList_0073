@@ -45,4 +45,6 @@ public:
         top = top->next;
         cout << "popped value: " << top->data << endl
     }
+
+    void peek()
 }
