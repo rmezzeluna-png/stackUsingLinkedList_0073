@@ -114,6 +114,14 @@ int main()
                 cout << "stacck is empty. no top value." << endl;
             }
             break;
-        }   
+        case 4:
+            cout << "exiting program." << endl;
+            break;
+        default:
+            cout << "invalid choice. try again." << endl;
+            break;
+        }
+        cout << endl;
     }
-}
+    return 0;
+};
